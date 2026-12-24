@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:21:34.643648Z",
+  "timestamp": "2026-12-24T23:36:54.769611Z",
   "macro_regime": {
     "inflation": {
       "value": 3.7325,
@@ -69,7 +69,7 @@
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_chf": 3143.82,
+    "price_chf": 3144.18,
     "returns": {
       "w1": -2.35,
       "m1": 2.38,
@@ -78,9 +78,9 @@
     },
     "returns_chf": {
       "w1": -3.53,
-      "m1": 4.89,
+      "m1": 4.9,
       "ytd": -8.32,
-      "y1": -11.84
+      "y1": -11.83
     },
     "real_yield_history": [
       -1.02,
