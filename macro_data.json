@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:39:08.476970Z",
+  "timestamp": "2027-01-01T14:10:44.763940Z",
   "macro_regime": {
     "inflation": {
       "value": 3.7325,
@@ -77,10 +77,10 @@
       "y1": null
     },
     "returns_chf": {
-      "w1": -0.36,
-      "m1": 2.16,
+      "w1": -0.14,
+      "m1": 2.38,
       "ytd": null,
-      "y1": -9.86
+      "y1": -9.66
     },
     "real_yield_history": [
       -0.97,
@@ -1385,13 +1385,13 @@
       3588.8999
     ],
     "dxy": {
-      "value": 107.447,
+      "value": 107.44,
       "signal": "headwind",
       "returns": {
         "w1": 1.01,
         "m1": 2.6,
         "ytd": null,
-        "y1": 9.37
+        "y1": 9.36
       }
     }
   },
